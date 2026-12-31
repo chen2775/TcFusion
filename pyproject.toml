@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tcfusion"
+version = "0.1.0"
+description = "Superconducting Tc regression from periodic crystal graphs and composition"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<3",
+    "pymatgen>=2025.10.7,<2026",
+    "torch>=2.4,<3",
+]
+
+[project.scripts]
+tcfusion = "tcfusion.__main__:main"
+
+[tool.setuptools]
+packages = ["tcfusion"]
